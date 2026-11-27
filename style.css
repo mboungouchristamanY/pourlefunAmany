@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+#root{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    margin:  2rem;
+    
+    background-color: #1E3A8A;
+    border: black 5px solid;
+}
+
+#root.active {
+    justify-content: space-between;
+}
+#root.actif #form,
+#root.actif #render {
+    display: block;
+    flex:1;
+    max-width: none;
+}
+
+fieldset{
+    padding: 2rem;
+    margin: 1.2 rem;
+    color: white;
+    padding-bottom: 6.8rem;
+    position: relative;
+}
+#form {
+    padding: 1rem;
+    color: white;
+
+}
+h2{
+    color: #F59E0B;
+    /* color: #1E3A8A; */
+    padding-bottom: 4px;
+}
+p{
+    padding-bottom: 8px;
+}
+input,label{
+    display: block;
+    padding: 5px;
+    padding-left: 4px;
+    padding-right: 4px;
+
+}
+input[type='number']{
+    padding-right:18px ;
+}
+
+button{
+    padding: 12px;
+    border-radius: 8%;
+    background-color: blue;
+    color:white;
+    position : absolute;
+}
+
+#render {
+    color : white;
+
+}

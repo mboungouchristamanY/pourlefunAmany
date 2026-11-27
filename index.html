@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+    <div id = "root">
+        <div id='form'>
+            <form>
+                <h2>Formulaire de connexion </h2>
+                <p>veillez zntrer vos identifiants valides afin que cela soit enregistrer dans la base de données </p>
+                <fieldset >
+                <label for="nom">entrez votre Nom  !</label>
+                <input type="text" name="nom" id="nom" placeholder="   Veillez entrer votre Nom ici " require>
+                <label for="prenom">entrez votre prénom  !</label>
+                <input type="text" name="prenom" id="prenom" placeholder=" Ex : Paul" require>
+                <label for="age">Entrer votre Age valide au format Numérique</label>
+                <input type="number" name="age" id="age" placeholder=' votre Age ici     . ' min=0 max=100 require>
+                <label for="profession">entrer votre profession ici</label>
+                <input type="text" name="profession" id="profession" placeholder=" EX: Professeur / Eleve " require>
+                <button type="submit">Envoyer</button>
+                </fieldset>
+            </form>
+        </div>
+        <div id='render'>
+            
+        </div>
+    </div>
+    <script src="script.js">
+        
+    </script>
+    </body>
+</html>
